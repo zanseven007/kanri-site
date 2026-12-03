@@ -2821,7 +2821,7 @@
   },
   "skyCondition" : "partlyCloudy",
   "source" : {
-    "accessedAt" : "2026-12-03T08:20:17+00:00",
+    "accessedAt" : "2026-12-03T08:55:25+00:00",
     "database" : "https:\/\/registry.opendata.aws\/open-meteo\/",
     "method" : "AWS OM point samples at the nearest hour to local astronomical sunrise or sunset; weather-derived sky condition",
     "modelGroupBySiteDate" : {
@@ -2841,7 +2841,7 @@
         "2026-12-05" : "upcoming"
       },
       "argentina-fitz-roy" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -2876,17 +2876,17 @@
         "2026-12-05" : "upcoming"
       },
       "beijing-beihai" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
       "beijing-jingshan" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
       "beijing-shiqikong" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3026,7 +3026,7 @@
         "2026-12-05" : "upcoming"
       },
       "dalian-xinghai" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3486,7 +3486,7 @@
         "2026-12-05" : "upcoming"
       },
       "qingdao-xiaomai" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3546,7 +3546,7 @@
         "2026-12-05" : "upcoming"
       },
       "shanghai-binjiang" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3596,7 +3596,7 @@
         "2026-12-05" : "upcoming"
       },
       "suzhou-jinji" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3606,7 +3606,7 @@
         "2026-12-05" : "upcoming"
       },
       "sydney-mrs-macquaries" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3626,7 +3626,7 @@
         "2026-12-05" : "upcoming"
       },
       "tianjin-jinwan" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -3636,7 +3636,7 @@
         "2026-12-05" : "upcoming"
       },
       "torres-base" : {
-        "2026-12-03" : "upcoming",
+        "2026-12-03" : "2026-12-03T06Z",
         "2026-12-04" : "upcoming",
         "2026-12-05" : "upcoming"
       },
@@ -11689,6 +11689,22 @@
         "cma_grapes_global" : {
           "cma_grapes_global" : {
             "cellLatitudeLongitude" : {
+              "argentina-fitz-roy" : [
+                -49.3125,
+                -73
+              ],
+              "beijing-beihai" : [
+                39.9375,
+                116.375
+              ],
+              "beijing-jingshan" : [
+                39.9375,
+                116.375
+              ],
+              "beijing-shiqikong" : [
+                39.9375,
+                116.25
+              ],
               "bled-ojstrica" : [
                 46.3125,
                 14.125
@@ -11696,6 +11712,10 @@
               "busan-dadaepo" : [
                 35.0625,
                 129
+              ],
+              "dalian-xinghai" : [
+                38.9375,
+                121.5
               ],
               "fiji-natadola" : [
                 -18.0625,
@@ -11737,9 +11757,33 @@
                 50.0625,
                 14.375
               ],
+              "qingdao-xiaomai" : [
+                36.0625,
+                120.375
+              ],
               "rio-mirante-dona-marta" : [
                 -22.9375,
                 -43.25
+              ],
+              "shanghai-binjiang" : [
+                31.1875,
+                121.5
+              ],
+              "suzhou-jinji" : [
+                31.3125,
+                120.75
+              ],
+              "sydney-mrs-macquaries" : [
+                -33.8125,
+                151.25
+              ],
+              "tianjin-jinwan" : [
+                39.1875,
+                117.25
+              ],
+              "torres-base" : [
+                -50.9375,
+                -73
               ],
               "tre-cime-locatelli" : [
                 46.6875,
@@ -11766,6 +11810,22 @@
         "ecmwf_ifs" : {
           "ecmwf_ifs" : {
             "cellLatitudeLongitude" : {
+              "argentina-fitz-roy" : [
+                -49.314587000000003,
+                -73.018867900000004
+              ],
+              "beijing-beihai" : [
+                39.894551800000002,
+                116.3598326
+              ],
+              "beijing-jingshan" : [
+                39.964850599999998,
+                116.396648
+              ],
+              "beijing-shiqikong" : [
+                39.964850599999998,
+                116.2709497
+              ],
               "bled-ojstrica" : [
                 46.362038699999999,
                 14.112
@@ -11773,6 +11833,10 @@
               "busan-dadaepo" : [
                 35.043936700000003,
                 128.93129769999999
+              ],
+              "dalian-xinghai" : [
+                38.840070300000001,
+                121.5983607
               ],
               "fiji-natadola" : [
                 -18.101933200000001,
@@ -11814,9 +11878,33 @@
                 50.087873500000001,
                 14.475524500000001
               ],
+              "qingdao-xiaomai" : [
+                36.028119500000003,
+                120.4274611
+              ],
               "rio-mirante-dona-marta" : [
                 -22.9525483,
                 -43.2150313
+              ],
+              "shanghai-binjiang" : [
+                31.2478032,
+                121.5
+              ],
+              "suzhou-jinji" : [
+                31.318101899999998,
+                120.6793802
+              ],
+              "sydney-mrs-macquaries" : [
+                -33.848857600000002,
+                151.19551680000001
+              ],
+              "tianjin-jinwan" : [
+                39.121265399999999,
+                117.1978022
+              ],
+              "torres-base" : [
+                -50.9314587,
+                -72.964285700000005
               ],
               "tre-cime-locatelli" : [
                 46.643233700000003,
@@ -11843,6 +11931,22 @@
         "gfs_global" : {
           "ncep_gfs013" : {
             "cellLatitudeLongitude" : {
+              "argentina-fitz-roy" : [
+                -49.261301099999997,
+                -73.007813200000001
+              ],
+              "beijing-beihai" : [
+                39.889353200000002,
+                116.3671854
+              ],
+              "beijing-jingshan" : [
+                39.889353200000002,
+                116.3671854
+              ],
+              "beijing-shiqikong" : [
+                40.006502500000003,
+                116.2499979
+              ],
               "bled-ojstrica" : [
                 46.332567300000001,
                 14.062498700000001
@@ -11850,6 +11954,10 @@
               "busan-dadaepo" : [
                 35.086229899999999,
                 129.02343540000001
+              ],
+              "dalian-xinghai" : [
+                38.835008999999999,
+                121.5234354
               ],
               "fiji-natadola" : [
                 -18.0995743,
@@ -11891,9 +11999,33 @@
                 50.081346500000002,
                 14.4140611
               ],
+              "qingdao-xiaomai" : [
+                36.0234247,
+                120.4687479
+              ],
               "rio-mirante-dona-marta" : [
                 -22.9026976,
                 -43.242188499999997
+              ],
+              "shanghai-binjiang" : [
+                31.2203014,
+                121.5234354
+              ],
+              "suzhou-jinji" : [
+                31.337450700000002,
+                120.7031229
+              ],
+              "sydney-mrs-macquaries" : [
+                -33.914736400000002,
+                151.17187269999999
+              ],
+              "tianjin-jinwan" : [
+                39.186457099999998,
+                117.1874979
+              ],
+              "torres-base" : [
+                -50.9013919,
+                -73.007813200000001
               ],
               "tre-cime-locatelli" : [
                 46.6840154,
@@ -11917,6 +12049,22 @@
           },
           "ncep_gfs025" : {
             "cellLatitudeLongitude" : {
+              "argentina-fitz-roy" : [
+                -49.25,
+                -73
+              ],
+              "beijing-beihai" : [
+                40,
+                116.5
+              ],
+              "beijing-jingshan" : [
+                40,
+                116.5
+              ],
+              "beijing-shiqikong" : [
+                40,
+                116.25
+              ],
               "bled-ojstrica" : [
                 46.25,
                 14
@@ -11924,6 +12072,10 @@
               "busan-dadaepo" : [
                 35,
                 129
+              ],
+              "dalian-xinghai" : [
+                39,
+                121.5
               ],
               "fiji-natadola" : [
                 -18,
@@ -11965,9 +12117,33 @@
                 50,
                 14.5
               ],
+              "qingdao-xiaomai" : [
+                36,
+                120.5
+              ],
               "rio-mirante-dona-marta" : [
                 -23,
                 -43.25
+              ],
+              "shanghai-binjiang" : [
+                31.25,
+                121.5
+              ],
+              "suzhou-jinji" : [
+                31.25,
+                120.75
+              ],
+              "sydney-mrs-macquaries" : [
+                -33.75,
+                151.25
+              ],
+              "tianjin-jinwan" : [
+                39.25,
+                117.25
+              ],
+              "torres-base" : [
+                -51,
+                -73
               ],
               "tre-cime-locatelli" : [
                 46.75,
